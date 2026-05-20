@@ -3,6 +3,10 @@
 > **Historical Public Snapshot** — This repository is published as a portfolio archive.
 > It is not actively maintained and is not recommended for production use without a full security review.
 
+<p align="center">
+  <img src="docs/screenshots/pushfusion.png" alt="PushFusion logo" width="160">
+</p>
+
 PushFusion is a legacy push notification service and management system with test clients for Android, iOS, and Windows Phone. It was created in 2014 as a diploma project (*Diplomarbeit*) at [HF-ICT](https://www.hf-ict.ch/) by Benjamin Schudel, Jonathan Kunz, and Jason Angelakos.
 
 ---
@@ -208,7 +212,22 @@ Spring Security is configured in `pushfusion-web/src/main/resources/security.xml
 
 ## Screenshots
 
-> TODO: Add screenshots of the management web UI, dashboard, and test apps.
+These screenshots show the original PushFusion management UI from the 2014 diploma project. They are preserved as part of this historical public snapshot.
+
+<p>
+  <img src="docs/screenshots/dashboard.png" alt="Dashboard" width="48%">
+  <img src="docs/screenshots/devicesgeo.png" alt="Device geo view" width="48%">
+</p>
+
+<p>
+  <img src="docs/screenshots/managepushs.png" alt="Manage push notifications" width="48%">
+  <img src="docs/screenshots/sendpush.png" alt="Send push notification" width="48%">
+</p>
+
+<p>
+  <img src="docs/screenshots/statistics.png" alt="Statistics" width="48%">
+  <img src="docs/screenshots/statistics2.png" alt="Statistics detail" width="48%">
+</p>
 
 ---
 
