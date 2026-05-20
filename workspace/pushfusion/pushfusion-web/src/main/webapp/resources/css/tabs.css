@@ -1,0 +1,89 @@
+
+/* root element for tabs  */
+ul.tabs {
+    list-style:none;
+    border-bottom:1px solid #666;
+    height:auto;
+	float: left;
+}
+
+/* single tab */
+ul.tabs li {
+    float:left;
+    text-indent:0;
+	line-height: 30px;
+}
+ul.tabs li:before {
+	content: none;
+}
+/* link inside the tab. uses a background image */
+ul.tabs a {
+    display:block;
+    height: 30px;
+    line-height:30px;
+    width: auto;
+    text-align:center;
+    text-decoration:none;
+    color:#fff;
+    padding:10px 20px;
+    margin:0px;
+    position:relative;
+    top:1px;
+	font-weight: bold;
+	font-variant: small-caps;
+}
+
+/* when mouse enters the tab */
+ul.tabs a:hover {
+
+}
+
+/* active tab uses a class name "current" */
+ul.tabs a.current, ul.tabs a.current:hover, ul.tabs li.current a {
+
+}
+ul.tabs li {
+	position: relative;
+}
+.panes {
+	width: 100%;
+	float: left;
+	position: relative;
+}
+
+
+/* initially all panes are hidden */
+.panes .pane {
+    display:none;
+}
+
+/* tab pane styling */
+.panes > div {
+    display:none;
+    padding:15px 10px 50px 10px;
+    height:auto;
+    background-color:#fff;
+    margin-bottom: 10px;
+    float: left;
+    width: 1198px;
+}
+.panes div > div{
+	display: block;
+}
+/* Forms in Tabs */
+.clear_field fieldset, .clear_field fieldset:hover , .clear_field fieldset legend{
+	border:none;
+	box-shadow: none;
+	background: none;
+	text-shadow: none;
+	margin: 0;
+	padding: 0;
+}
+.clear_field fieldset legend {
+	color: #65C833;
+	font-size: 22px;
+	padding: 0;
+	margin: 0 0 20px 0;
+	font-variant: normal;
+	font-weight: bold;
+}

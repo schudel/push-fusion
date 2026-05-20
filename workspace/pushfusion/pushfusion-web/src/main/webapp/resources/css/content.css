@@ -1,0 +1,138 @@
+/***************************************************************/
+/*      ____            _     _____          _                 */
+/*     |  _ \ _   _ ___| |__ |  ___|   _ ___(_) ___  _ __      */
+/*     | |_) | | | / __| '_ \| |_ | | | / __| |/ _ \| '_ \     */
+/*     |  __/| |_| \__ \ | | |  _|| |_| \__ \ | (_) | | | |    */
+/*     |_|    \__,_|___/_| |_|_|   \__,_|___/_|\___/|_| |_|    */
+/*                                                             */
+/*     project:		PushFusion Push Notification Service       */
+/*     author:		Jason Angelakos                            */
+/*     version:		1.0                                        */
+/*     date:		21.03.2014                                 */
+/*                                                             */
+/***************************************************************/
+
+@media all {
+
+	p {
+		font-size: 16px;
+	}
+
+	ul {
+		padding: 0;
+		margin: 0;
+	}
+
+	li {
+		list-style-type: none;
+		list-style-position: outside;
+	}
+
+	li:before {
+		content: "\002022";
+		color: #65C833;
+		margin: 0 10px 0 0;
+		float: left;
+	}
+
+	a, a:link, a:visited, a:hover, a:focus {
+		color: #4d4d4d;
+		outline: none;
+	}
+	a:hover {
+		text-decoration: none;
+	}
+	h1, h2, h3, h4, h5 {
+		color: #65C833;
+        text-shadow: -1px -1px 1px #fff;
+        margin: 5px 0 10px 0;
+	}
+	h1 {
+		color: white;
+		text-shadow: none;
+        margin: 10px 0 20px 0;
+
+	}
+	#main_footer h1, #main_footer h2, #main_footer h3, #main_footer h4, #main_footer h5 {
+		color: #ffffff;
+		text-shadow: 1px 1px 1px #000;
+	}
+	#main_footer #links {
+		padding-left: 10px;
+		margin-left: 10px;
+	}
+	#main_footer #links li {
+		color:#65C833;
+		list-style-type: none;
+		line-height: 25px;
+	}
+	#main_footer #links li a {
+		color: #65C833;
+		line-height: 25px;		
+	}
+	#main_footer #links li i {
+		margin: 5px 0 0 0;
+	}
+	h1 {
+		font-variant: small-caps;
+		font-size: 32px;
+	}
+	h1 i {
+		float: right;
+	}
+	h1 a.button {
+	 float: right;
+	 margin-right: 0;
+	}
+	h2 {
+		font-variant: small-caps;
+		font-size: 26px;
+	}
+	h3 {
+		font-size: 22px;
+	}
+	h4 {
+		font-size: 19px;
+	}
+	h5 {
+		font-size: 16px;
+	}
+
+	blockquote {
+		font-style: italic;
+		color: #65C833;
+		margin: 5px 0;
+		padding: 0 20px;
+	}
+	blockquote:before {
+		content: "\00AB";
+		color: #65C833;
+		margin: 0 5px 0 0;
+	}
+	blockquote:after {
+		content: "\00BB";
+		color: #65C833;
+		margin: 0 0 0 5px;
+	}
+	.module ul {
+		margin: 10px 0;
+	}
+	.module ul li {
+		line-height: 30px;
+		height: 30px;
+		list-style-type: none;
+		font-weight: bold;
+		font-style: italic;
+	}
+	.module ul li span{
+		line-height: 20px;
+		vertical-align: top;
+
+	}
+	.module ul li:before {
+		content: none;
+	}
+	.module ul li img {
+		margin: 0 5px 0 0;
+	}
+}

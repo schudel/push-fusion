@@ -1,0 +1,100 @@
+/***************************************************************/
+/*      ____            _     _____          _                 */
+/*     |  _ \ _   _ ___| |__ |  ___|   _ ___(_) ___  _ __      */
+/*     | |_) | | | / __| '_ \| |_ | | | / __| |/ _ \| '_ \     */
+/*     |  __/| |_| \__ \ | | |  _|| |_| \__ \ | (_) | | | |    */
+/*     |_|    \__,_|___/_| |_|_|   \__,_|___/_|\___/|_| |_|    */
+/*                                                             */
+/*     project:		PushFusion Push Notification Service       */
+/*     author:		Benjamin Schudel                           */
+/*     version:		1.0                                        */
+/*     date:		23.06.2014                                 */
+/*                                                             */
+/***************************************************************/
+
+@media all {
+	#users {
+		overflow:auto;
+	}
+	
+	.divleft {
+		width: 45%;
+		float: left;
+	}
+		
+	.divright {
+		width: 45%;
+		float: left;
+	}
+	
+	div#profile, div#profile_pwd{
+		width: 45%;
+		float: left;
+	}
+	
+	div#profile input {
+	}
+	
+	#responseMessage{
+		color: red;
+		font-weight: bold;
+	}
+	
+	#responseDiv{
+		float:none; 
+		clear:both;
+		padding-top: 10px;
+	}
+	
+	#roles-modal-content, #permissions-modal-content {
+		max-height: 600px;
+		overflow: hidden;
+	}
+
+	#roles-modal-content ul, #permissions-modal-content ul { 
+		overflow: auto; 
+		/*border: 1px solid #000; */
+	}
+	
+	#roles-modal-content ul, #permissions-modal-content ul { 
+		list-style-type: none; 
+		margin: 0; 
+		padding: 0; 
+		overflow-x: hidden; 
+	}
+	
+	#roles-modal-content li, #permissions-modal-content li { 
+		margin: 0; 
+		padding: 0; 
+	}
+	
+	#roles-modal-content label, #permissions-modal-content label { 
+		display: block; 
+		color: WindowText;
+		background-color: Window; 
+		margin: 0; 
+		padding: 0; 
+		width: 100%; 
+	}
+	
+	#roles-modal-content label:hover, #permissions-modal-content label:hover { 
+		background-color: #BBFFAA; 
+		color: #4d4d4d;
+	}
+	
+	#permissions-modal-content ul li:before, #roles-modal-content ul li:before{
+		content: none;
+	}
+	#permissions-modal-content ul, #roles-modal-content ul {
+		margin: 10px 0;
+	}
+	#permissions-modal-content label, #roles-modal-content label {
+		line-height: 30px;
+	}	
+	
+	#permissionsDiv, #rolesDiv {
+		border: 1px solid #BBFFAA;
+		max-height: 500px;
+		overflow: auto;
+	}
+}

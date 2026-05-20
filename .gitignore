@@ -1,0 +1,271 @@
+# =============================================================================
+# PushFusion — Multi-Platform .gitignore
+# Legacy HF-ICT Diploma Project (2014)
+# Covers: Java/Maven, Android/ADT, iOS/Xcode, Windows Phone/Visual Studio,
+#         Eclipse, IntelliJ IDEA, VS Code, Node.js, general artifacts
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# SECURITY — Never commit these
+# -----------------------------------------------------------------------------
+*.keystore
+*.jks
+*.p12
+# Exception: self-signed APNS test keystores (dummy certs for unit tests only — not real credentials)
+!workspace/pushfusion/pushfusion-apns/src/test/resources/clientStore.p12
+!workspace/pushfusion/pushfusion-apns/src/test/resources/serverStore.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+*.der
+*.mobileprovision
+*.provisionprofile
+signing.properties
+keystore.properties
+local.properties
+.env
+.env.*
+secrets.properties
+secrets.xml
+google-services.json
+GoogleService-Info.plist
+
+# -----------------------------------------------------------------------------
+# Java / Maven
+# -----------------------------------------------------------------------------
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# -----------------------------------------------------------------------------
+# Android / ADT
+# -----------------------------------------------------------------------------
+bin/
+gen/
+out/
+*.apk
+*.aab
+*.ap_
+*.dex
+proguard/
+# Keep project.properties, AndroidManifest.xml, proguard-project.txt
+# as they are part of the legacy Android project definition.
+
+# -----------------------------------------------------------------------------
+# iOS / Xcode
+# -----------------------------------------------------------------------------
+DerivedData/
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+Pods/
+.build/
+Carthage/Build/
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# -----------------------------------------------------------------------------
+# Windows Phone / Visual Studio / .NET
+# -----------------------------------------------------------------------------
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.xap
+*.appx
+*.appxbundle
+*.appxupload
+*.msix
+*.msixbundle
+*.msixupload
+.vs/
+*.ncrunchproject
+*.ncrunchsolution
+_ReSharper*/
+*.ReSharper
+*.DotSettings.user
+packages/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+ScaffoldingReadMe.txt
+StyleCopReport.xml
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# -----------------------------------------------------------------------------
+# Eclipse / ADT / Spring Tool Suite
+# -----------------------------------------------------------------------------
+.metadata/
+.recommenders/
+.springBeans
+.sts4-cache/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.classpath
+RemoteSystemsTempFiles/
+Servers/
+.project
+
+# Keep meaningful legacy Eclipse project files if present at module level.
+# These are excluded globally but the existing ones in the repo are kept
+# because they define the original project structure (see README).
+
+# -----------------------------------------------------------------------------
+# IntelliJ IDEA
+# -----------------------------------------------------------------------------
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# -----------------------------------------------------------------------------
+# VS Code
+# -----------------------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# -----------------------------------------------------------------------------
+# Node.js / npm / Frontend
+# -----------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.yarn-integrity
+dist/
+.sass-cache/
+.cache/
+*.css.map
+*.js.map
+
+# -----------------------------------------------------------------------------
+# Logs & Temp files
+# -----------------------------------------------------------------------------
+*.log
+*.logs
+logs/
+Logs/
+*.tmp
+*.temp
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# -----------------------------------------------------------------------------
+# Database exports / backups
+# -----------------------------------------------------------------------------
+*.sql
+*.sqlite
+*.db
+*.dump
+
+# -----------------------------------------------------------------------------
+# Explicitly kept legacy files (do not add to ignore unless generated)
+# README.md, LICENSE, SECURITY.md, AGENTS.md are always tracked.
+# AndroidManifest.xml, project.properties, proguard-project.txt,
+# .sln, .csproj are intentionally kept as part of the legacy project.
+# -----------------------------------------------------------------------------

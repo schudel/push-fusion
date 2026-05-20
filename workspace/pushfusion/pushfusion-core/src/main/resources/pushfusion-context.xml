@@ -1,0 +1,54 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xmlns:context="http://www.springframework.org/schema/context"
+    xmlns:tx="http://www.springframework.org/schema/tx"
+    xmlns:jpa="http://www.springframework.org/schema/data/jpa"
+	xsi:schemaLocation=
+    "http://www.springframework.org/schema/context
+     http://www.springframework.org/schema/context/spring-context-4.0.xsd
+     http://www.springframework.org/schema/tx 
+     http://www.springframework.org/schema/tx/spring-tx-4.0.xsd
+     http://www.springframework.org/schema/data/jpa
+     http://www.springframework.org/schema/data/jpa/spring-jpa.xsd
+     http://www.springframework.org/schema/beans 
+     http://www.springframework.org/schema/beans/spring-beans-4.0.xsd">
+
+<!--  Instruct Spring to perform declarative transaction
+      management automatically on annotated classes  -->
+<tx:annotation-driven />
+
+<context:component-scan base-package="com.pushfusion.core" />
+<context:annotation-config />
+
+<bean id="dataSource" 
+   class="org.springframework.jdbc.datasource.DriverManagerDataSource">
+    <property name="driverClassName" 
+        value="${hibernate.connection.driver_class}"/>
+    <property name="url" 
+        value="${hibernate.connection.url}"/>
+    <property name="username" value="${hibernate.connection.username}"/>
+    <property name="password" value="${hibernate.connection.password}"/>
+ </bean>
+
+ <bean id="jpaVendorAdapter"
+        class="org.springframework.orm.jpa.vendor.HibernateJpaVendorAdapter">
+   <property name="databasePlatform" 
+             value="${hibernate.dialect}"/>
+   <property name="generateDdl" value="${hibernate.generateDdl}" />
+   <property name="showSql" value="${hibernate.showSql}" />
+ </bean>
+
+<bean id="emf" 
+   class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
+  <property name="persistenceUnitName" value="pushfusion-pu"/>
+  <property name="dataSource" ref="dataSource" />
+  <property name="jpaVendorAdapter" ref="jpaVendorAdapter" />
+</bean>
+
+<bean id="transactionManager" 
+  class="org.springframework.orm.jpa.JpaTransactionManager">
+    <property name="entityManagerFactory" ref="emf" />
+</bean>
+<jpa:repositories base-package="com.pushfusion.core.repository" />
+
+</beans>

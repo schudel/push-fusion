@@ -1,0 +1,56 @@
+/***************************************************************/
+/*      ____            _     _____          _                 */
+/*     |  _ \ _   _ ___| |__ |  ___|   _ ___(_) ___  _ __      */
+/*     | |_) | | | / __| '_ \| |_ | | | / __| |/ _ \| '_ \     */
+/*     |  __/| |_| \__ \ | | |  _|| |_| \__ \ | (_) | | | |    */
+/*     |_|    \__,_|___/_| |_|_|   \__,_|___/_|\___/|_| |_|    */
+/*                                                             */
+/*     project:		PushFusion Push Notification Service       */
+/*     author:		Jason Angelakos                            */
+/*     version:		1.0                                        */
+/*     date:		21.03.2014                                 */
+/*                                                             */
+/***************************************************************/
+
+@media all{
+	/* Navigation */
+	nav#main_navi {
+		margin: 30px 0 0 50px;
+		float: right;
+	}
+	nav#main_navi ul {
+		margin: 0;
+		padding: 0;
+	}
+	nav#main_navi ul:after {
+		content: "";
+		clear: both;
+		display: block;
+	}
+	nav#main_navi ul li {
+		float: left;
+		list-style-type: none;
+		line-height: 50px;
+	}
+	nav#main_navi ul li:before {
+		content: none;
+	}
+	nav#main_navi ul li a, nav#main_navi ul li a:link, nav#main_navi ul li a:visited{
+		color: white;
+		font-variant: small-caps;
+		font-size: 22px;
+		text-decoration: none;
+		padding: 5px 15px;
+		display: block;
+		text-shadow: -1px 1px 1px #051E36;	
+		outline: none;
+	}
+	nav#main_navi ul li a:hover {
+		text-shadow: -1px -1px 2px #fff;
+	}
+	nav#main_navi ul li.active a, nav#main_navi ul li a:focus{
+		border: 1px white solid;
+		padding: 4px 14px;
+		background: #6CCA3C;
+	}
+}

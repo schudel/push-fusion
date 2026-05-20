@@ -1,0 +1,224 @@
+/***************************************************************/
+/*      ____            _     _____          _                 */
+/*     |  _ \ _   _ ___| |__ |  ___|   _ ___(_) ___  _ __      */
+/*     | |_) | | | / __| '_ \| |_ | | | / __| |/ _ \| '_ \     */
+/*     |  __/| |_| \__ \ | | |  _|| |_| \__ \ | (_) | | | |    */
+/*     |_|    \__,_|___/_| |_|_|   \__,_|___/_|\___/|_| |_|    */
+/*                                                             */
+/*     project:		PushFusion Push Notification Service       */
+/*     author:		Jason Angelakos                            */
+/*     version:		1.0                                        */
+/*     date:		21.03.2014                                 */
+/*                                                             */
+/***************************************************************/
+
+@media all{
+	table {
+		border-spacing: 0;
+	    border-collapse: collapse;	
+	}
+	form {
+		margin: 0 0 20px 0;
+		float: left;
+		width: 100%;
+	}
+	fieldset {
+		border: 1px #65C833 solid;
+		padding: 20px;
+		margin: 10px 0;
+		background: #eeeeee;
+		box-shadow: -1px 1px 3px #051E36;
+		}
+	fieldset:hover {
+		box-shadow: -1px 2px 5px #051E36;	
+	}
+	legend {
+		padding: 5px 10px;
+		border: 1px white solid;
+		background: #65C833; /* Old browsers */
+		/* IE9 SVG, needs conditional override of 'filter' to 'none' */
+		background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIwJSIgeTI9IjEwMCUiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2IyZTQ5OSIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgICA8c3RvcCBvZmZzZXQ9IjglIiBzdG9wLWNvbG9yPSIjODdkNDYxIiBzdG9wLW9wYWNpdHk9IjEiLz4KICAgIDxzdG9wIG9mZnNldD0iNTAlIiBzdG9wLWNvbG9yPSIjNjVjODMzIiBzdG9wLW9wYWNpdHk9IjEiLz4KICAgIDxzdG9wIG9mZnNldD0iOTQlIiBzdG9wLWNvbG9yPSIjMmFhODZlIiBzdG9wLW9wYWNpdHk9IjEiLz4KICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE1OTE3ZSIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBmaWxsPSJ1cmwoI2dyYWQtdWNnZy1nZW5lcmF0ZWQpIiAvPgo8L3N2Zz4=);
+		background: -moz-linear-gradient(top,  #b2e499 0%, #87d461 8%, #65c833 50%, #2aa86e 94%, #15917e 100%); /* FF3.6+ */
+		background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#b2e499), color-stop(8%,#87d461), color-stop(50%,#65c833), color-stop(94%,#2aa86e), color-stop(100%,#15917e)); /* Chrome,Safari4+ */
+		background: -webkit-linear-gradient(top,  #b2e499 0%,#87d461 8%,#65c833 50%,#2aa86e 94%,#15917e 100%); /* Chrome10+,Safari5.1+ */
+		background: -o-linear-gradient(top,  #b2e499 0%,#87d461 8%,#65c833 50%,#2aa86e 94%,#15917e 100%); /* Opera 11.10+ */
+		background: -ms-linear-gradient(top,  #b2e499 0%,#87d461 8%,#65c833 50%,#2aa86e 94%,#15917e 100%); /* IE10+ */
+		background: linear-gradient(to bottom,  #b2e499 0%,#87d461 8%,#65c833 50%,#2aa86e 94%,#15917e 100%); /* W3C */
+		filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#b2e499', endColorstr='#15917e',GradientType=0 ); /* IE6-8 */
+		color: white;
+		font-variant: small-caps;
+		box-shadow: -1px 1px 1px #aaa;
+		text-shadow: -1px 1px 1px #051E36;
+		font-size: 22px;
+	}
+	label {
+		float: left;
+		clear: left;
+		line-height: 20px;
+		margin: 5px;
+	}
+	strong {
+		font-weight: bold;
+		float: left;
+		clear: left;
+		line-height: 30px;
+	}
+	i {
+		float: left;
+    	padding: 0 10px 0 0;
+    	margin: 5px 0;
+	} 
+	input, button, select, optgroup, option, textarea, a.button, input.button {
+		padding: 5px 10px;
+		border: 1px #65C833 solid;
+		display: block;
+		box-shadow: -1px 1px 1px #aaaaaa;
+		float: left;
+		margin: 0 10px 10px 0;
+		outline: none;
+		text-decoration: none;
+		font-size: 14px;
+		line-height: 20px;
+	}
+	a.light {
+	
+	}
+	input:focus, button:focus, select:focus, optgroup:focus, option:focus, textarea:focus, a.button:focus, input.button:focus {
+		box-shadow: 0 0 1px #65C833;
+	}
+	input:hover, button:hover, select:hover, optgroup:hover, option:hover, textarea:hover, a.button:hover, input.button:hover {
+		box-shadow: 0 0 4px #65C833;
+	}
+	input, select, textarea {
+		clear: left;
+	}
+	input {
+		width: 80%;
+	}
+	input[type="radio"], input[type="checkbox"]{
+		width: 10px;
+		height: 20px;
+		margin: 5px 10px;
+		box-shadow: none;
+		clear: none;
+	}
+	input[type="radio"] + label, input[type="checkbox"] + label {
+		clear: none;
+	}
+	input[type="radio"]{
+		clear: none;
+	}
+	/* FontAwesome in Input fields*/
+	.fa-wrapper input[type="text"] {
+   		position: relative; 
+	}
+	input { font-family: 'FontAwesome', Ubuntu, sans-serif; }
+	textarea {
+		font-family: inherit;
+	}
+	button, input[type="submit"], input.button, a.button, a.button:focus, a.button:link, a.button:hover {
+		cursor: pointer;
+		background: #45484d; /* Old browsers */
+		/* IE9 SVG, needs conditional override of 'filter' to 'none' */
+		background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIwJSIgeTI9IjEwMCUiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzQ1NDg0ZCIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMDAwMDAiIHN0b3Atb3BhY2l0eT0iMSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNncmFkLXVjZ2ctZ2VuZXJhdGVkKSIgLz4KPC9zdmc+);
+		background: -moz-linear-gradient(top,  #45484d 0%, #000000 100%); /* FF3.6+ */
+		background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#45484d), color-stop(100%,#000000)); /* Chrome,Safari4+ */
+		background: -webkit-linear-gradient(top,  #45484d 0%,#000000 100%); /* Chrome10+,Safari5.1+ */
+		background: -o-linear-gradient(top,  #45484d 0%,#000000 100%); /* Opera 11.10+ */
+		background: -ms-linear-gradient(top,  #45484d 0%,#000000 100%); /* IE10+ */
+		background: linear-gradient(to bottom,  #45484d 0%,#000000 100%); /* W3C */
+		filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#45484d', endColorstr='#000000',GradientType=0 ); /* IE6-8 */
+		color: white;
+		font-weight: bold;
+		padding: 4px 10px;
+	}
+	button:hover, button:focus, input[type="submit"]:hover, input[type="submit"]:focus, input.button:hover, input.button:focus, a.button:hover, a.button:focus {
+		background: #7d818e; /* Old browsers */
+		/* IE9 SVG, needs conditional override of 'filter' to 'none' */
+		background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIwJSIgeTI9IjEwMCUiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzdkODE4ZSIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMyODI4MjgiIHN0b3Atb3BhY2l0eT0iMSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNncmFkLXVjZ2ctZ2VuZXJhdGVkKSIgLz4KPC9zdmc+);
+		background: -moz-linear-gradient(top,  #7d818e 0%, #282828 100%); /* FF3.6+ */
+		background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#7d818e), color-stop(100%,#282828)); /* Chrome,Safari4+ */
+		background: -webkit-linear-gradient(top,  #7d818e 0%,#282828 100%); /* Chrome10+,Safari5.1+ */
+		background: -o-linear-gradient(top,  #7d818e 0%,#282828 100%); /* Opera 11.10+ */
+		background: -ms-linear-gradient(top,  #7d818e 0%,#282828 100%); /* IE10+ */
+		background: linear-gradient(to bottom,  #7d818e 0%,#282828 100%); /* W3C */
+		filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7d818e', endColorstr='#282828',GradientType=0 ); /* IE6-8 */
+	}
+	button:focus {
+		box-shadow: none;
+	}
+	/* get rid of buttons outlines */
+	:focus {outline:none;}
+	::-moz-focus-inner {border:0;}
+	/*for FireFox*/
+    input[type="submit"]::-moz-focus-inner, input[type="button"]::-moz-focus-inner, input[type="file"]::-moz-focus-inner
+    {   
+        border : 0px;
+    } 
+	/*for IE8 */
+    input[type="submit"]:focus, input[type="button"]:focus, input[type="file"]:focus
+    {     
+        outline : none; 
+    }
+	select {
+		line-height: 40px;
+		vertical-align: middle;
+	}
+	select#app {
+		height: 30px;
+	}
+	.confButton {
+		float:none;
+	}
+	.confButton button{
+		width: 220px;
+		height: auto;
+	}
+	optgroup {
+	
+	}
+	option {
+		float: none;
+		margin: 0;
+		border: none
+	}
+	option:selected {
+		background: lightgreen;
+	}
+	textarea {
+		width: 80%;
+		min-height: 80px;
+	}
+	fieldset span {
+		float: left;
+		font-style: italic;
+	}
+	fieldset p {
+		line-height: 40px;
+		width: 100%;
+		float: left;
+		margin: 0;
+	}
+	fieldset hr{
+		clear: both;
+		margin: 0;
+		color: none;
+		border: none;
+	}
+	/* Tables */
+	table {
+		width: 100%;
+	}
+	table td, table th {
+		vertical-align: top;
+	}
+	.uploadInfo {
+		float: left;
+		color: green;
+		margin: 0 10px 0 0;
+	}
+	#imageUpResult {
+		height: 60px;
+		width: 300px;
+	}
+}

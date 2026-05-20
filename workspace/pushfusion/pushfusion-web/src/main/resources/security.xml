@@ -1,0 +1,53 @@
+<beans:beans 
+  xmlns="http://www.springframework.org/schema/security"
+  xmlns:beans="http://www.springframework.org/schema/beans"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans-4.0.xsd
+    http://www.springframework.org/schema/security
+    http://www.springframework.org/schema/security/spring-security-3.2.xsd">
+
+	<!-- Security configuration for REST services. -->
+	<http pattern="/rest/**" authentication-manager-ref="authenticationManager" entry-point-ref="restServicesEntryPoint" create-session="stateless"><!--  use-expressions="true" -->
+		<custom-filter ref="restServicesFilter" before="PRE_AUTH_FILTER" />
+	</http>
+	<!-- Entry point for REST service. -->
+	<beans:bean id="restServicesEntryPoint" class="com.pushfusion.web.security.RestAuthenticationEntryPoint" />
+	<!-- Filter for REST services. -->
+	<beans:bean id="restServicesFilter" class="com.pushfusion.web.security.RestUsernamePasswordAuthenticationFilter">
+		<beans:property name="postOnly" value="false" />
+		<beans:property name="authenticationManager" ref="authenticationManager" />
+		<beans:property name="authenticationSuccessHandler" ref="restServicesSuccessHandler" />
+	</beans:bean>
+	<!-- A handler for successful REST service authentication. -->
+	<beans:bean id="restServicesSuccessHandler" class="com.pushfusion.web.security.RestAuthenticationSuccessHandler" />
+    
+	<!-- Security configuration for other resources. Use login form. -->
+	<http pattern="/resources/css/**" security="none"/>	
+	<http pattern="/resources/images/**" security="none"/>
+	<http pattern="/login*" security="none"/>
+	<http pattern="/resources/fonts/**" security="none"/>
+	<http pattern="/resources/less/**" security="none"/>
+	<http pattern="/resources/scss/**" security="none"/>	
+	<http auto-config="true" use-expressions="true"><!-- use-expressions="true" -->
+	  <intercept-url pattern="/**" access="isAuthenticated()" /> <!-- isAuthenticated() -->
+	  <form-login	login-page="/login" default-target-url="/" authentication-failure-url="/loginError" />
+	  <logout logout-success-url="/login" />
+	  <!-- <remember-me key="uniqueAndSecret" />  -->
+	</http>
+ <!--  	
+	<authentication-manager alias="authenticationManager">
+ 	  <authentication-provider>
+	    <user-service>
+	      <user name="admin" password="admin" authorities="ROLE_USER, ROLE_ADMIN" />
+	      <user name="user" password="user" authorities="ROLE_USER" />
+	    </user-service>
+	  </authentication-provider>
+	</authentication-manager>
+  -->
+   	<beans:bean id="customAuthenticationProvider" class="com.pushfusion.web.security.CustomAuthenticationProvider"/>
+ 	<authentication-manager alias="authenticationManager">
+	  <authentication-provider ref="customAuthenticationProvider"/>
+	</authentication-manager>
+
+</beans:beans> 

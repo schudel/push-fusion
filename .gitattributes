@@ -1,0 +1,115 @@
+# Git Attributes — PushFusion
+# https://git-scm.com/docs/gitattributes
+# Normalize line endings and mark binary files correctly.
+
+# =============================================================================
+# Default: normalize text files to LF in repository
+# =============================================================================
+* text=auto
+
+# =============================================================================
+# Explicitly text — always LF in repo, platform-native checkout
+# =============================================================================
+*.java        text eol=lf
+*.xml         text eol=lf
+*.properties  text eol=lf
+*.yml         text eol=lf
+*.yaml        text eol=lf
+*.json        text eol=lf
+*.html        text eol=lf
+*.htm         text eol=lf
+*.jsp         text eol=lf
+*.css         text eol=lf
+*.scss        text eol=lf
+*.sass        text eol=lf
+*.less        text eol=lf
+*.js          text eol=lf
+*.ts          text eol=lf
+*.md          text eol=lf
+*.txt         text eol=lf
+*.sh          text eol=lf
+*.m           text eol=lf
+*.h           text eol=lf
+*.plist       text eol=lf
+*.storyboard  text eol=lf
+*.xib         text eol=lf
+*.gitignore   text eol=lf
+*.gitattributes text eol=lf
+*.editorconfig  text eol=lf
+
+# =============================================================================
+# Windows project files — CRLF acceptable (native for VS / .NET tools)
+# =============================================================================
+*.sln         text eol=crlf
+*.csproj      text eol=crlf
+*.vbproj      text eol=crlf
+*.vcxproj     text eol=crlf
+*.props       text eol=crlf
+*.targets     text eol=crlf
+*.xaml        text eol=crlf
+*.cs          text eol=crlf
+*.aspx        text eol=crlf
+*.config      text eol=crlf
+*.resx        text eol=crlf
+
+# =============================================================================
+# Binary files — do not modify
+# =============================================================================
+*.class       binary
+*.jar         binary
+*.war         binary
+*.ear         binary
+*.apk         binary
+*.aab         binary
+*.ipa         binary
+*.xap         binary
+*.appx        binary
+*.appxbundle  binary
+*.dex         binary
+
+# Certificates and keystores — binary and sensitive
+*.p12         binary
+*.pfx         binary
+*.jks         binary
+*.keystore    binary
+*.pem         binary
+*.key         binary
+*.cer         binary
+*.crt         binary
+*.der         binary
+*.mobileprovision binary
+
+# Images
+*.png         binary
+*.jpg         binary
+*.jpeg        binary
+*.gif         binary
+*.bmp         binary
+*.ico         binary
+*.tif         binary
+*.tiff        binary
+*.webp        binary
+*.svg         text eol=lf
+*.xcassets    binary
+
+# Fonts
+*.ttf         binary
+*.otf         binary
+*.woff        binary
+*.woff2       binary
+*.eot         binary
+
+# Visual Studio binary user files
+*.suo         binary
+*.user        binary
+
+# Archives
+*.zip         binary
+*.tar         binary
+*.gz          binary
+*.7z          binary
+*.rar         binary
+
+# Flash / legacy
+*.swf         binary
+*.fla         binary

@@ -1,0 +1,166 @@
+/***************************************************************/
+/*      ____            _     _____          _                 */
+/*     |  _ \ _   _ ___| |__ |  ___|   _ ___(_) ___  _ __      */
+/*     | |_) | | | / __| '_ \| |_ | | | / __| |/ _ \| '_ \     */
+/*     |  __/| |_| \__ \ | | |  _|| |_| \__ \ | (_) | | | |    */
+/*     |_|    \__,_|___/_| |_|_|   \__,_|___/_|\___/|_| |_|    */
+/*                                                             */
+/*     project:		PushFusion Push Notification Service       */
+/*     author:		Jason Angelakos                            */
+/*     version:		1.0                                        */
+/*     date:		21.03.2014                                 */
+/*                                                             */
+/***************************************************************/
+
+@media all{
+	/* Setup */
+	html {
+		overflow-y: scroll;
+	}
+	html, body {
+		margin: 0;
+		padding: 0;
+		font-size:100.1%;
+		font-family: 'Ubuntu', sans-serif;
+		height: 100%;
+		width: 100%;
+	}
+	body {
+	
+	}
+	header {
+		padding: 0;
+	}
+	section {
+		padding: 5px 10px;
+		position: relative;
+	}
+	footer {
+		padding: 0;
+	}
+	footer:after, footer:before, section#main_section:after, section#main_section:before, section.grid:after, section.grid:before {
+		content:"";
+		display:table;
+	}
+	footer:after, section#main_section:after, section.grid:after {
+		clear:both;
+	}
+	nav {
+
+	}
+	article {
+		padding: 0;
+	}
+	/*
+	aside {
+		width: 25%;
+		float: right;
+	}
+	/* Size */
+	.header_wrapper, .content_wrapper, .footer_wrapper {
+		width: 100%;
+		min-width: 1010px;
+	}
+	header#main_header, section#main_section, footer#main_footer, section.grid {
+		width: 1220px;
+		margin: 0 auto;
+	}
+
+	header#main_header {
+		height: 120px;
+		padding: 5px 10px;
+	}
+	article#main_article {
+		/*width: 75%;*/
+		width: 100%;
+		padding: 0;
+	}
+	footer#main_footer {
+		padding: 15px 10px 30px 10px;
+	}
+	footer#main_footer li{
+		liste-style-type: none;
+	}
+	footer#main_footer li:before{
+		content: none;
+	}
+	/* Positions */
+
+	#main_header span#citing {
+		float: left;
+		margin: 0 0 0 10px;
+	}
+	#main_header span#logout, #main_header span#profile, #main_header span#log{
+		float:right;
+		margin: 0 0 0 15px;
+	}
+	#main_header span#logout i, #main_header span#profile i, #main_header span#log i{
+		padding: 0 5px 0 0;
+		margin: 2px 0 0 0;
+	}
+	#main_header span#logout a, #main_header span#profile a{
+		color: white;
+		text-decoration: none;
+	}
+	#main_header span {
+		font-style: italic;
+	}
+	img#logo {
+		float: left;
+		clear: left;
+	}
+	/* Grid Layout */
+	.grid article{
+		width: 31%;
+		float: left;
+		padding: 0;
+		margin: 0 3% 35px 0;
+		background: white;
+	}
+	.grid article.third {
+		margin: 0 0 30px 0;
+		clear: right;
+	}
+	.grid article h2 {
+		margin: 0;
+		padding: 10px 20px;
+		color: white;
+		line-height: 40px;
+	}
+	.grid article h2 a, .grid article h2 a:link, .grid article h2 a:hover, .grid article h2 a:focus {
+		display: block;
+		color: white;
+		text-decoration: none;
+	}
+	.grid article img.icon {
+		float: right;
+	}
+	.grid article .module {
+		padding: 0 20px 10px 20px;
+		height: 225px;
+		overflow-y: scroll;
+	}
+	.grid article footer {
+		padding: 0 20px;
+	}
+	.grid article .module #dashboard_msg {
+		min-height: 50px;
+		height: 50px;
+	}
+	.grid form {
+		margin: 0;
+	}
+	.right {
+		float: right;
+		margin-right: 0;
+		margin-left: 10px;
+	}
+	.left {
+		float: left;
+	}
+	hr {
+		clear: both;
+		border: none;
+		margin: 0;
+	}
+}
