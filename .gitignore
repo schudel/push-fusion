@@ -264,6 +264,13 @@ Icon?
 *.dump
 
 # -----------------------------------------------------------------------------
+# Design source & Flash files (not served by any web server)
+# -----------------------------------------------------------------------------
+*.psd
+*.fla
+*.swf
+
+# -----------------------------------------------------------------------------
 # Explicitly kept legacy files (do not add to ignore unless generated)
 # README.md, LICENSE, SECURITY.md, AGENTS.md are always tracked.
 # AndroidManifest.xml, project.properties, proguard-project.txt,
