@@ -41,6 +41,7 @@ retained as historical code and documented here for transparency.
 | **High** | `pushfusion-iOSTestApp/…/Constants.m` | Mitigated | Hardcoded demo credentials, app UUID replaced with `CHANGE_ME` placeholders. |
 | **High** | `pushfusion-WindowsPhoneTestApp/…/MainPage.xaml.cs` | Mitigated | Hardcoded demo credentials replaced with `CHANGE_ME` placeholders. |
 | **High** | `pushfusion-core/…/UserServiceImpl.java` | Mitigated | Hardcoded default admin password in `initializeAdministrator()` seed method replaced with `CHANGE_ME` placeholder. |
+| **High** | `pushfusion-core/…/NotificationTest.java` | Mitigated | Real GCM API key, GCM device registration ID, APNS certificate password, and APNS device token replaced with `CHANGE_ME` placeholders. These were test values used during the 2014 diploma project and are no longer active credentials. |
 | **High** | `workspace/.../pushfusion-apns/src/main/resources/iOSTestAppCert.p12` | Mitigated | Real APNS certificate excluded from repository via `.gitignore` (`*.p12`). Not staged, not committed. |
 | **Medium** | `pushfusion-AndroidTestApp/…/CommonUtilities.java` | Accepted Legacy Risk | GCM Sender ID hardcoded. GCM is deprecated and this project ID is no longer active. |
 | **Medium** | `pushfusion-iOSTestApp/…/Constants.m` | Accepted Legacy Risk | Server URL `http://www.pushfusion.com/pushfusion-web` hardcoded. Domain is not operated by the authors and may be expired or reassigned. |

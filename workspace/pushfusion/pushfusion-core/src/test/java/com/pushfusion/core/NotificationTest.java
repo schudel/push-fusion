@@ -37,11 +37,11 @@ import com.pushfusion.mpns.MpnsService;
 @DatabaseSetup("/db-export.xml")*/
 public class NotificationTest {
 	private String windowsPhoneSubscriptionUri = "https://..../";
-	private String androidServiceAuthenticationToken = "AIzaSyDkGm_dw5ik79d3K1LDDhGwGUxH9JxybFk";
-	private String androidDeviceRegistrationID = "APA91bFgX0uLmHt1wcBuQUPYKJ2Ncngw_qpQIqCC7xTBxSAdn5NhJbOL2K_XHz2Hv1kXE0b4fdMcJcLT2V-mSYt1LQEytW6sGJ7fleCiCK8H-zOZGr_kdfBUTmjDgsXyoi1el7SWi9Q9YtsokcREZ_hKJy8pwfOQ1g";
+	private String androidServiceAuthenticationToken = "CHANGE_ME"; // GCM API key — do not commit real value
+	private String androidDeviceRegistrationID = "CHANGE_ME"; // GCM device registration ID — do not commit real value
 	private String iOsCertificateP12 = "/certificates/iOSTestApp.p12";
-	private String iOsCertificateP12Password = "pushfusion.com";
-	private String iOsDeviceToken = "5eeae27265eb94396ac7485a01193572541f249effdb7a26c82c81b8dc440654";
+	private String iOsCertificateP12Password = "CHANGE_ME"; // APNS certificate password — do not commit real value
+	private String iOsDeviceToken = "CHANGE_ME"; // APNS device token — do not commit real value
 
 	/*	 
 	@Test
